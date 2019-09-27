@@ -33,6 +33,7 @@
     pools address and DM the tx id, your plotterId and the bind data to
     user `felixbrucker` on [Discord](https://discord.gg/gNHhn9y).
 
+---
 
 <a name="guide02" />
 
@@ -55,6 +56,7 @@
    Signature` input field and press `Verify identity`:
    [[/images/bhd-sign-5.png]]
 
+---
 
 <a name="guide03" />
 
