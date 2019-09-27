@@ -4,12 +4,12 @@ This wiki will list general FAQ and Guides related to Foxy-Pools.
 
 ## Select the coin
 
-- [BHD](coins/bhd/index)
-- [LHD](coins/lhd/index)
-- [HDD](coins/hdd/index)
-- [BOOM](coins/boom/index)
-- [BURST](coins/burst/index)
-- [DISC](coins/disc/index)
+- [BHD](bhd-index)
+- [LHD](lhd-index)
+- [HDD](hdd-index)
+- [BOOM](boom-index)
+- [BURST](burst-index)
+- [DISC](disc-index)
 
 ## Questions or need help?
 
