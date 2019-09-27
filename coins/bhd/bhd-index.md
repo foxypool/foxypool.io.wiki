@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**BHD**](coins/bhd/index)
+[**HOME**](Home) > [**BHD**](bhd-index)
 
 ## Contents
 
@@ -17,14 +17,14 @@
 3. Enter the pools address into the `Bind To` field.
 4. Enter your plotterId passphrase into the `Plotter` field.
 5. Change the `Valid Height` to 24 hours (288 blocks).
-   [[/images/bhd-bind-2]]
+   [[/images/bhd-bind-2.png]]
 6. Click on `Generate Bind Data` button.
 7. Copy the plotterId and bind data is displayed and you can copy the
-   bind data with the `Copy bind data` button. [[/images/bhd-bind-3]]
+   bind data with the `Copy bind data` button.
+   [[/images/bhd-bind-3.png]]
 8. Open the [Foxy-Pool BHD web UI](https://bhd.foxypool.cf/bind) and
    enter your plotterId and the copied bind data.
-9. Press the `Bind` button. 
-[[/images/bhd-bind-4]]
+9. Press the `Bind` button. [[/images/bhd-bind-4.png]]
 10. If there is no more balance in the pool please send 0.2 BHD to the
     pools address and DM the tx id, your plotterId and the bind data to
     user `felixbrucker` on [Discord](https://discord.gg/gNHhn9y).
