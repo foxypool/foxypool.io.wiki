@@ -9,3 +9,4 @@ This wiki will list general FAQ and Guides related to Foxy-Pools.
 ## Questions or need help?
 
 Check out our [Discord](https://discord.gg/gNHhn9y) server.
+t
