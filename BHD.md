@@ -62,3 +62,5 @@
 1. First [log in](#guide02).
 2. Click the `Set distribution ratio` button and then set your preferred
    DR: [[/images/bhd-dr-1.png]] [[/images/bhd-dr-2.png]]
+3. To save click `Save`. **Note**: DR can only be changed every 4 hours
+   and is active after the current block ended.
