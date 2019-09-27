@@ -21,8 +21,8 @@
 5. Change the `Valid Height` to 24 hours (288 blocks).
    [[/images/bhd-bind-2.png]]
 6. Click on `Generate Bind Data` button.
-7. Copy the plotterId and bind data is displayed and you can copy the
-   bind data with the `Copy bind data` button.
+7. Your plotterId and bind data are displayed and you can copy the bind
+   data with the `Copy bind data` button.
 
   [[/images/bhd-bind-3.png]]
 
