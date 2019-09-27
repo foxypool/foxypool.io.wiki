@@ -22,7 +22,7 @@
 7. Copy the plotterId and bind data is displayed and you can copy the
    bind data with the `Copy bind data` button.
    
-<div style="align: center"><img src="./images/bhd-bind-3.png"></div>
+<img align="center" src="./images/bhd-bind-3.png">
 
 8. Open the [Foxy-Pool BHD web UI](https://bhd.foxypool.cf/bind) and
    enter your plotterId and the copied bind data.
